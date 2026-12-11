@@ -1,0 +1,10 @@
+{
+  "hmiLanguages": [
+    "CHINESISCH_TRADITIONELL",
+    "KANTONESISCH_TRADITIONELL"
+  ],
+  "rhmiLocales": [
+    "zh_TW",
+    "zh_yue_Hant_CN"
+  ]
+}
